@@ -4,3 +4,4 @@ Welcome to the docs wiki! Any sort of docs about docs will be linked from here.
 
 ### Plans
 [Fn CLI Docs Plan](Fn-CLI-Docs-Plan)  
+[Fn Docs Plan](Fn-Docs-Plan)  
