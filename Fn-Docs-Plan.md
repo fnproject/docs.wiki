@@ -3,7 +3,8 @@
 ## Fn Documentation Scope
 Here is a brief overview of the **documentation assets** we will create for our documentation.
 
-* Tutorials [/tutorials](https://github.com/fnproject/tutorials)
+### Tutorials [/tutorials](https://github.com/fnproject/tutorials)
+
     * Quickstart Tutorials (Beginner)
         * Current Hello world tutorials: Go, Java, Node.js, Python, Ruby
         * Other beginner level tutorials
@@ -11,7 +12,8 @@ Here is a brief overview of the **documentation assets** we will create for our 
         * Database
         * Flow
         * Grafana/Prometheus
-* Docs (/docs)
+### Docs (/docs)
+
     * Developer Guide - (Concepts) 
     * Operators Guide
     * CLI Guide
@@ -20,15 +22,17 @@ Here is a brief overview of the **documentation assets** we will create for our 
         * How-to Guide (Usage example of key commands and concepts)
     * API Guide
         * Point too existing service.
-* Samples (/samples)
-    * Code samples created by community
-    * Source Code + Guidance
-* Videos (YouTube)
-    * Links to public talks
-* MOOCs (TBD)
-    * Free online classes
-    * Can be offered with instructor or stand alone
-    * Question: Do we do open source MOOC? Or link to product specific MOOCs by vendors?
+
+### Examples (/examples) - Code examples from community
+>Description: Example are detailed code samples that provide some sort of guidance on how the code was developed. Guidance could be a simple overview of the code in the README.md or detailed comments in the code. To be an example there should be some content that helps other developers undestand the code.
+
+### Videos (YouTube)
+> Description: Links to public talks
+
+### MOOCs (TBD)
+> Free online classes where lectures are provided as short videos and labs are self paced. Thus the whole class can be taken at the learners pace. Normally broken up into weeks with 2 to 3 hours of content per week.
+
+* Question: Do we do open source MOOC? Or link to product specific MOOCs by vendors?
 
 
 # Fn Current and Planned Documentation
