@@ -1,42 +1,49 @@
 # Fn Documentation Plan 2018
 
 ## Fn Documentation Scope
-Here is a brief overview of the **documentation assets** we will create for our documentation.
+Here is a brief overview of the **documentation assets** we will create for our documentation. Each asset has a brief definition/description to explain how it differs from other asses.
 
 ### Tutorials [/tutorials](https://github.com/fnproject/tutorials)
+> Tutorials are learning guides that show how to accomplish specific tasks. They are designed to be concise and only show the steps necessary to complete a task. They are not designed to be comprehensive guides to all possible commands.
 
-    * Quickstart Tutorials (Beginner)
-        * Current Hello world tutorials: Go, Java, Node.js, Python, Ruby
-        * Other beginner level tutorials
-    * Tutorials (Intermediate to Advanced)
-        * Database
-        * Flow
-        * Grafana/Prometheus
+#### Kinds of tutorials
+* Beginner Tutorials
+    * Current Quickstart Hello world tutorials: Go, Java, Node.js, Python, Ruby
+    * Other beginner level tutorials: Async, Docker
+* Intermediate to Advanced Tutorials
+    * Database
+    * Flow
+    * Grafana/Prometheus
+
 ### Docs (/docs)
+Our core docs are
 
-    * Developer Guide - (Concepts) 
-    * Operators Guide
-    * CLI Guide
-        * Reference (Help Text for each command. Links to How-tos)
+#### Developer Guide - (Concepts)
+> Guides and information on developing for Fn.
+
+#### Operators Guide
+> Guides and information on operating an Fn implementation.
+
+#### CLI Reference Guide
+> Reference information for each Fn command. Each reference points to a CLI how-to which provides usage examples of each command.
             * Automatically generated
         * How-to Guide (Usage example of key commands and concepts)
-    * API Guide
-        * Point too existing service.
+
+#### API Guide
+> A reference guides showing all the possible REST API calls that can be made with Fn server.
 
 ### Examples (/examples) - Code examples from community
->Description: Example are detailed code samples that provide some sort of guidance on how the code was developed. Guidance could be a simple overview of the code in the README.md or detailed comments in the code. To be an example there should be some content that helps other developers undestand the code.
+>Description: Examples are detailed code samples that provide some sort of guidance on how the code was developed. Guidance could be a simple overview of the code in the README.md or detailed comments in the code. To be an example there should be some content that helps other developers understand the code.
 
 ### Videos (YouTube)
-> Description: Links to public talks
+> Description: Links to public talks about Fn made by the Fn team.
 
 ### MOOCs (TBD)
 > Free online classes where lectures are provided as short videos and labs are self paced. Thus the whole class can be taken at the learners pace. Normally broken up into weeks with 2 to 3 hours of content per week.
 
-* Question: Do we do open source MOOC? Or link to product specific MOOCs by vendors?
-
 
 # Fn Current and Planned Documentation
-If you are a developer using Fn through the API, this section is for you.
+This section links to our current and planned documentation. This section is temporary. Once content is moved to the new /docs repository, it will be removed.
 
 ## Developer Guide
 ### Getting Started
