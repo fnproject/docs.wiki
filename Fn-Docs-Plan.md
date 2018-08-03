@@ -4,7 +4,7 @@
 Here is a brief overview of the **documentation assets** we will create for our documentation. Each asset has a brief definition/description to explain how it differs from other asses.
 
 ### Tutorials [/tutorials](https://github.com/fnproject/tutorials)
-> Tutorials are learning guides that show how to accomplish specific tasks. They are designed to be concise and only show the steps necessary to complete a task. They are not designed to be comprehensive guides to all possible commands.
+> **Description:** Tutorials are learning guides that show how to accomplish specific tasks. They are designed to be concise and only show the steps necessary to complete a task. They are not designed to be comprehensive guides to all possible commands.
 
 #### Kinds of tutorials
 * Beginner Tutorials
@@ -16,30 +16,31 @@ Here is a brief overview of the **documentation assets** we will create for our 
     * Grafana/Prometheus
 
 ### Docs (/docs)
-Our core docs are
+Our core docs are provide guides to specific topics about Fn. These guides are designed to be more comprehensive and detailed.
 
 #### Developer Guide - (Concepts)
-> Guides and information on developing for Fn.
+> **Description:** Guides and information on developing applications for Fn.
 
 #### Operators Guide
-> Guides and information on operating an Fn implementation.
+> **Description:** Guides and information on operating an Fn implementation.
 
 #### CLI Reference Guide
-> Reference information for each Fn command. Each reference points to a CLI how-to which provides usage examples of each command.
-            * Automatically generated
-        * How-to Guide (Usage example of key commands and concepts)
+> **Description:** Reference information for each Fn command. Each reference points to a CLI how-to which provides usage examples of each command. The reference card generation is automated.
+
+#### CLI How-to Guide
+> **Description:** Examples of Fn CLI commands and command combinations.
 
 #### API Guide
-> A reference guides showing all the possible REST API calls that can be made with Fn server.
+> **Description:** A reference guides showing all the REST API calls for Fn server.
 
 ### Examples (/examples) - Code examples from community
 >Description: Examples are detailed code samples that provide some sort of guidance on how the code was developed. Guidance could be a simple overview of the code in the README.md or detailed comments in the code. To be an example there should be some content that helps other developers understand the code.
 
 ### Videos (YouTube)
-> Description: Links to public talks about Fn made by the Fn team.
+> **Description:** Links to public talks about Fn made by the Fn team.
 
 ### MOOCs (TBD)
-> Free online classes where lectures are provided as short videos and labs are self paced. Thus the whole class can be taken at the learners pace. Normally broken up into weeks with 2 to 3 hours of content per week.
+> **Description:** Free online classes where lectures are provided as short videos and labs are self paced. Thus the whole class can be taken at the learners pace. Normally broken up into weeks with 2 to 3 hours of content per week.
 
 
 # Fn Current and Planned Documentation
