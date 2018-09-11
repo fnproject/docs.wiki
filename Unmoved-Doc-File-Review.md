@@ -1,7 +1,7 @@
 This is a list of files that were not moved to the `docs` repo because they were not referenced in the docs. Files are listed by directory with a count of the files not moved for each directory. Detailed descriptions and suggested actions are provided below.
 
 ## docs (2)
-Note: Files related to the CLA are NOT moving to the `docs` repo.
+Swagger files stay where they are. 
 
 * [definitions.md](https://github.com/fnproject/fn/blob/master/docs/definitions.md) - Compares using CLI to using REST API
 * [serverless.md](https://github.com/fnproject/fn/blob/master/docs/serverless.md) - Intro to Serverless Computing (Can be deleted)
