@@ -7,7 +7,7 @@ Note: Files related to the CLA are NOT moving to the `docs` repo.
 * [serverless.md](https://github.com/fnproject/fn/blob/master/docs/serverless.md) - Intro to Serverless Computing (Can be deleted)
 
 ### contributors (2)
-Files discuss extending Fn using annotations and entensions. Seems like this should go under `develop` directory.
+Files discuss extending Fn using annotations and extensions. Seems like this should go under `develop` directory.
 
 * [annotations.md](https://github.com/fnproject/fn/blob/master/docs/contributors/annotations.md) - 6 mon old
 * [extensions.md](https://github.com/fnproject/fn/blob/master/docs/contributors/extensions.md) - 9 mon old
