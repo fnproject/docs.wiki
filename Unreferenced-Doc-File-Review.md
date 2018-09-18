@@ -3,8 +3,8 @@ This is a list of files that were not moved to the `docs` repo because they were
 ## docs (2)
 
 * Swagger files stay where they are. 
-* [definitions.md](https://github.com/fnproject/fn/blob/master/docs/definitions.md) - Compares using CLI to using REST API (Delete)
-* [serverless.md](https://github.com/fnproject/fn/blob/master/docs/serverless.md) - Intro to Serverless Computing (Delete)
+* [definitions.md](https://github.com/fnproject/fn/blob/master/docs/definitions.md) - Compares using CLI to using REST API (Copied. Linked. **Done**)
+* [serverless.md](https://github.com/fnproject/fn/blob/master/docs/serverless.md) - Intro to Serverless Computing (Copied. Linked. **Done**)
 
 ### contributors (2)
 Files discuss extending Fn using annotations and extensions. Seems like this should go under `develop` directory.
