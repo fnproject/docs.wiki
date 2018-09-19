@@ -18,8 +18,8 @@ These files were not copied to the new docs repository.
 * [cloudevents.md](https://github.com/fnproject/fn/blob/master/docs/developers/cloudevents.md) - Cloud events notes. (Copied. Linked. **Done**)
 * [ce-example.json](https://github.com/fnproject/fn/blob/master/docs/developers/ce-example.json) - Goes with Cloud events (Copied. Linked. **Done**)
 * [function-timeouts.md](https://github.com/fnproject/fn/blob/master/docs/developers/function-timeouts.md) - Overview of function timeouts. (Copied. Linked. **Done**)
-* [hybrid.md](https://github.com/fnproject/fn/blob/master/docs/developers/hybrid.md) - Looks like a proposal? Old file. (Delete?)
-* [model.md](https://github.com/fnproject/fn/blob/master/docs/developers/model.md) - Covers Fn objects. Pretty light (Delete?)
+* [hybrid.md](https://github.com/fnproject/fn/blob/master/docs/developers/hybrid.md) - Looks like a proposal? Old file. (Delete. Per Reed.)
+* [model.md](https://github.com/fnproject/fn/blob/master/docs/developers/model.md) - Covers Fn objects. Pretty light (Delete)
 * [usage.md](https://github.com/fnproject/fn/blob/master/docs/developers/usage.md) - Detailed example of using CLI. Out of date. Could be updated or not. (?)
 
 ### lambda (6)
