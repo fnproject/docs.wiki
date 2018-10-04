@@ -11,10 +11,10 @@ Your code is deployed to an Fn server where it is staged and ready to go when a 
 
 
 ## New Wording
-Writing a function for Fn is easy. You just create a small handler function that does the following:
+Writing a function for Fn is easy. Because of the language FDK, you just create a small handler function that does the following:
 
-* Reads data passed in an HTTP request in the format specified by the `content-type:`.  By default this is `text/plain`. (With the cli, use the `--content-type` to specify the content type.) 
-* Returns the data in an HTTP response using the same `content-type:`.
+* Reads data passed to the function by the FDK.  (By default `text/plain'. You can also configure another type.)
+* Returns the same data type that was passed.
 * Logs any errors to STERR
 
 > **Note:** See the [tutorial](https://fnproject.io/tutorials) for your language for an example of the function name used for that language.
