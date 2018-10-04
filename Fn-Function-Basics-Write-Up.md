@@ -13,11 +13,11 @@ Your code is deployed to an Fn server where it is staged and ready to go when a 
 ## New Wording
 Writing a function for Fn is easy. You just create a small handler function that does the following:
 
-* Reads data passed in an HTTP request in the format specified by the `content-type:`. 
-   * Default is text/plain
-   * Use the `--content-type` 
-* Returns 
-Logs any errors to STERR
+* Reads data passed in an HTTP request in the format specified by the `content-type:`.  By default this is `text/plain`. (With the cli, use the `--content-type` to specify the content type.) 
+* Returns the data in an HTTP response using the same `content-type:`.
+* Logs any errors to STERR
 
-Your code is deployed to an Fn server where it is staged and ready to go when that function is inovked. For example, to create deploy an Fn function create a myfunc directory, change into it, and execute these commands:
+> **Note:** See the [tutorial](https://fnproject.io/tutorials) for your language for an example of the function name used for that language.
+
+Your code is deployed to an Fn server where it is staged and ready to go when that function is invoked. For example, to create deploy an Fn function create a myfunc directory, change into it, and execute these commands:
 
