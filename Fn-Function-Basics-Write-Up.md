@@ -11,10 +11,13 @@ Your code is deployed to an Fn server where it is staged and ready to go when a 
 
 
 ## New Wording
-Writing a function for Fn is easy. You just create a small handler function code that does the following:
+Writing a function for Fn is easy. You just create a small handler function that does the following:
 
-Gets input via STDIN
-Produces output to STDOUT
+* Reads data passed in an HTTP request in the format specified by the `content-type:`. 
+   * Default is text/plain
+   * Use the `--content-type` 
+* Returns 
 Logs any errors to STERR
-You code is deployed to an Fn server where it is staged and ready to go when a call is made for that function. For example, to create deploy an Fn function create a myfunc directory, change into it, and execute these commands:
+
+Your code is deployed to an Fn server where it is staged and ready to go when that function is inovked. For example, to create deploy an Fn function create a myfunc directory, change into it, and execute these commands:
 
