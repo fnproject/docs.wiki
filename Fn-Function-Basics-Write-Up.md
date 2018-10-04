@@ -13,8 +13,8 @@ Your code is deployed to an Fn server where it is staged and ready to go when a 
 ## New Wording
 Writing a function for Fn is easy. Because of the language FDK, you just create a small handler function that does the following:
 
-* Reads data passed to the function by the FDK.  (By default `text/plain'. You can also configure another type.)
-* Returns the same data type that was passed.
+* Reads data passed to the function from Fn, does stuff!
+* Writes an output back to Fn
 * Logs any errors to STERR
 
 > **Note:** See the [tutorial](https://fnproject.io/tutorials) for your language for an example of the function name used for that language.
