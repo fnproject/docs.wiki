@@ -5,7 +5,6 @@ Docs stored here should cover how to develop an FDK for Fn. Any articles, tutori
 
 * How to develop an Fn FDK.
 * How to obtain an FDK.
-* How to include the FDK in the build for runtime images.
 * How to include the FDK in program dependencies when building a custom runtime image using a Dockerfile.
 
 **Examples:** Here are some example doc sites that have a format we desire to imitate.
