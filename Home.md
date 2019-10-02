@@ -3,7 +3,7 @@
 Welcome to the docs wiki! Any sort of docs about docs will be linked from here.
 
 ### Guides
-[Fn FDK Documentation Guide](https://github.com/fnproject/docs/wiki/Fn-FDK-Documentation-Guidelines)
+[Fn FDK Documentation Guide](https://github.com/fnproject/docs/wiki/Fn-FDK-Documentation-Guidelines)  
 [Fn Project Documentation Naming Rules](https://github.com/fnproject/docs/wiki/Fn-Project-Documentation-Naming-Rules)
 
 ### Plans
