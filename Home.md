@@ -7,5 +7,5 @@ Welcome to the docs wiki! Any sort of docs about docs will be linked from here.
 [Fn Project Documentation Naming Rules](https://github.com/fnproject/docs/wiki/Fn-Project-Documentation-Naming-Rules)
 
 ### Working Pages
-[Fn Contexts Docs Project](Fn-Contexts-Docs-Project)
+[Fn Contexts Docs Project](Fn-Contexts-Docs-Project)     
 [Fn CLI Docs Plan](Fn-CLI-Docs-Plan)  
